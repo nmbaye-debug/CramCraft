@@ -3,4 +3,16 @@
     padding: 0;
     box-sizing: 0;
     font-family: "Poppins";
+} 
+body{
+    min-height: 100vh;
+    background-image: url(https://i.pinimg.com/1200x/2d/f1/a0/2df1a0023376365af9c7712e687da9c6.jpg);
+    display: flex;
+    align-items: center;
+    justify-content: center;
+}
+.container {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
 }
