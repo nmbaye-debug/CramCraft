@@ -46,4 +46,20 @@ button{
     padding: 0.5em 1.5em;
     border-radius: 0.5em;
     border: none;
+    color: white;
+    cursor: pointer;
+    transition: all 0.2s ease-in-out;
+}
+button:hover{
+    transform: translateY(-10px);
+}
+#start{
+    background-color: rgb(0, 100, 0);
+}
+#stop
+{
+    background-color: rgb(154, 73, 66);
+}
+#reset{
+    background-color: rgb(71, 77, 201);
 }
