@@ -31,7 +31,7 @@ const startTimer = () => {
     },  1000);
 };
 
-const stopTimer = () => { clearInterval(interval); 
+const stopTimer = () => { clearInterval(interval); };
 
 const resetTimer = () => {
     clearInterval(interval);
