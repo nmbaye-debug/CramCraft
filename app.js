@@ -33,8 +33,12 @@ const startTimer = () => {
 
 const stopTimer = () => { clearInterval(interval); 
 
-    const resetTimer = () => {
-        clearInterval(interval);
-        timeLeft = 1500;
-        updateTimer();
-    };
+const resetTimer = () => {
+    clearInterval(interval);
+    timeLeft = 1500;
+    updateTimer();
+}
+
+start.addEventListener("click", startTimer);
+stop.addEventListener("click", stopTimer);
+reset.addEventListener("click", resetTimer);
